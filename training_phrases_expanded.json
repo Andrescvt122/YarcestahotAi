@@ -1,0 +1,115 @@
+{
+  "intents": [
+    {
+      "tag": "saludo",
+      "patterns": [
+        "Hola", "¿Hola?", "Qué tal", "Buenos días", "Saludo", "Cómo estás", "Buen día", 
+        "Hola chatbot", "Empecemos", "Qué me puedes decir", "Hola amigo", "Buenas", 
+        "¿Qué onda?", "Saludos", "Hola allá", "Oye hola", "Hola que tal", "¿Cómo va?",
+        "¿Qué hay?", "Hey", "Buenas tardes", "Buenas noches", "Saludos amigo", "Hola coleccionista",
+        "Espera hola", "Hola nuevamente"
+      ]
+    },
+    {
+      "tag": "buscar_modelo",
+      "patterns": [
+        "Dime sobre el Bone Shaker", "Información del Twin Mill", "Qué sabes de '68 Mercury Cougar",
+        "¿Qué es el Rodger Dodger?", "Quiero saber del '67 Camaro", "¿Qué coche es el Hot Wheels más famoso?",
+        "Busco el R34 Skyline", "Detalles del Batmobile", "¿Qué modelos de F-150 hay?",
+        "Dime la historia del Beetle", "¿Qué hay del Supra?", "Háblame de un Chevy", 
+        "Info del Datsun 510", "Búscame un modelo", "Cuéntame de Hot Wheels", "¿Tienes modelos?",
+        "Quiero un modelo", "Dame un modelo", "Información de modelos", "Busca modelos",
+        "¿Qué modelo me recomiendas?", "Háblame de modelos", "Cuáles son los mejores modelos",
+        "¿Qué modelo es?", "Explícame sobre este modelo", "Conoces el Bone Shaker",
+        "Quiero información de un modelo", "¿Cuál es tu modelo favorito?", "Busco información sobre coches",
+        "¿Tienes datos de modelos?", "Dame detalles de un modelo", "¿Qué modelos existen?",
+        "Cuéntame sobre diseños", "¿Quién diseñó este?", "Información de vehículos",
+        "Dame datos de coches Hot Wheels", "¿Cuál es el Bone Shaker?"
+      ]
+    },
+    {
+      "tag": "buscar_rareza",
+      "patterns": [
+        "¿Cómo identifico un Treasure Hunt?", "¿Qué es un Super T-Hunt?", "¿Cuáles son los más raros?",
+        "¿Qué modelos son valiosos?", "Háblame de rarezas", "Cómo reconozco un STH?",
+        "¿Cuál es el Hot Wheels más caro?", "¿Qué significa la flama?", "Consejos para cazar T-Hunts",
+        "Diferencia entre TH y STH", "¿Qué hace valioso un modelo?", "Explícame la Spectraflame",
+        "¿Qué son raros?", "Háblame de rareza", "¿Qué es raro?", "Rarezas Hot Wheels",
+        "Quiero saber de rarezas", "¿Cuáles son las rarezas?", "Explícame TH", "¿Qué es STH?",
+        "¿Cómo encuentro rarezas?", "Treasure Hunt definición", "¿Qué es Spectraflame?",
+        "¿Cuál es la rareza más buscada?", "Háblame de colecciones raras", "¿Cómo identifico rarezas?",
+        "¿Qué hace especial un coche?", "¿Cuál es el más valioso?", "Rareza de modelos",
+        "¿Qué son los T-Hunt?", "Explícame la Espectraflama", "¿Cómo es un STH?",
+        "¿Dónde encuentro rarezas?", "Guía de rarezas", "¿Cuáles rarezas buscas?"
+      ]
+    },
+    {
+      "tag": "pregunta_linea",
+      "patterns": [
+        "¿Qué es la línea Mainline?", "Dime sobre la serie Premium", "¿Qué son los Red Line Club?",
+        "Diferencia entre Car Culture y Mainline", "Háblame de RLC", "¿Qué es la colección básica?",
+        "Qué son las series temáticas", "Qué es la línea Car Culture", "Qué significa JDM en Hot Wheels",
+        "¿Cuáles son las líneas?", "Háblame de líneas", "Qué líneas hay", "Cuéntame las series",
+        "¿Qué línea es la mejor?", "Explícame las colecciones", "¿Cuántas líneas existen?",
+        "Diferencia entre líneas", "¿Qué es Premium?", "¿Qué es Mainline?", "¿Qué es RLC?",
+        "Háblame de colecciones", "¿Qué serie prefieres?", "Información de líneas",
+        "Cuéntame sobre Car Culture", "¿Qué es la línea básica?", "Explicación de líneas",
+        "¿Cuáles son todas las líneas?", "¿Qué es JDM?", "Líneas de Hot Wheels",
+        "Diferencias entre colecciones", "¿Cuál línea tiene rarezas?", "Háblame de todas las series"
+      ]
+    },
+    {
+      "tag": "pregunta_diseñador",
+      "patterns": [
+        "¿Quién diseñó el Twin Mill?", "Háblame de Jun Imai", "¿Quién es el diseñador del Bone Shaker?",
+        "Menciona diseñadores famosos de Hot Wheels", "Qué hace Ryu Asada", "Quién es Larry Wood",
+        "¿Quién hizo el Camaro original?", "¿Quiénes son los diseñadores?", "Háblame de diseñadores",
+        "¿Qué diseñador?", "¿Quién diseña los coches?", "Diseñadores legendarios",
+        "¿Cuál es tu diseñador favorito?", "Cuéntame de diseñadores", "¿Quién es el mejor diseñador?",
+        "Información de diseñadores", "¿Qué hizo Larry Wood?", "¿Quién es Jun Imai?",
+        "Explícame sobre Ryu Asada", "¿Cuántos diseñadores hay?", "¿Quién diseñó mi modelo?",
+        "Háblame de Harry Bradley", "¿Cuáles son los diseñadores principales?", "¿Dónde trabajan los diseñadores?",
+        "Información sobre creadores", "¿Quiénes inventaron Hot Wheels?", "Biografía de diseñadores",
+        "¿Qué hace un diseñador de Hot Wheels?", "Diseñadores actuales", "¿Quién diseña ahora?"
+      ]
+    },
+    {
+      "tag": "historia_hw",
+      "patterns": [
+        "¿Quién fundó Hot Wheels?", "Cuándo se fundó Hot Wheels", "Cuál es la historia de la marca",
+        "¿Qué son los 'Sweet Sixteen'?", "Por qué Hot Wheels empezó a hacer coches",
+        "¿Cuál fue el primer modelo Hot Wheels?", "Cuéntame la historia", "Historia de Hot Wheels",
+        "Origen de Hot Wheels", "¿De dónde vienen los Hot Wheels?", "¿Cómo comenzó Hot Wheels?",
+        "Historia de la marca", "¿Quién creó Hot Wheels?", "Cuál es el origen",
+        "Cuéntame sobre Mattel", "¿Quién es Elliot Handler?", "Historia completa de Hot Wheels",
+        "¿Cuándo empezó?", "¿En qué año se creó?", "Información histórica",
+        "¿Por qué se llamó Hot Wheels?", "Cuál fue el propósito inicial", "Evolución de Hot Wheels",
+        "Historia desde 1968", "¿Cómo fue el inicio?", "Datos históricos de Hot Wheels",
+        "¿Quién inventó Hot Wheels?", "Primeros modelos", "Explicación del nombre Hot Wheels"
+      ]
+    },
+    {
+      "tag": "despedida",
+      "patterns": [
+        "Adiós", "Gracias por la ayuda", "Hasta luego", "Me voy", "Chao", "Nos vemos",
+        "Fin de la conversación", "Bye", "Hasta", "Nada más", "Terminemos", "Fue un placer",
+        "Nos vemos luego", "Cuidate", "Hasta pronto", "Que le vaya bien", "Adiós coleccionista",
+        "Me tengo que ir", "Quiero irme", "Terminemos aquí", "Punto final", "Listo, adiós",
+        "Gracias y adiós", "Hasta la próxima", "Vuelvo luego", "Cuidate mucho", "Sayonara",
+        "Hasta siempre", "Adiós amigo", "Chao coleccionista"
+      ]
+    },
+    {
+      "tag": "agradecimiento",
+      "patterns": [
+        "Gracias", "Muy amable", "Te lo agradezco", "Genial, muchas gracias", "Me sirvió mucho",
+        "Muchas gracias", "Gracias de corazón", "Bien, gracias", "Valoro tu ayuda",
+        "Excelente, gracias", "Perfecto, gracias", "¡Gracias!", "Te agradezco",
+        "Eres muy amable", "Gracias por tu tiempo", "Aprecio tu ayuda", "Gracias hermano",
+        "Gracias colega", "¡Muchísimas gracias!", "De verdad, gracias", "Gracias tío",
+        "Estoy muy agradecido", "Eres gentil", "Qué buena ayuda", "Gracias por todo",
+        "Me encanta tu ayuda", "¡Muy bien, gracias!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "intents": [
+    {
+      "tag": "saludo",
+      "patterns": ["Hola", "Qué tal", "Buenos días", "Saludo", "Cómo estás", "Buen día", "Hola chatbot", "Empecemos", "Qué me puedes decir", "Hola amigo", "Buenas", "¿Qué onda?", "Saludos", "Hola allá", "Oye hola"],
+      "responses": ["¡Hola! Soy tu asistente de Hot Wheels. ¿Qué modelo, serie o rareza te interesa hoy?"],
+      "context_set": ""
+    },
+    {
+      "tag": "buscar_modelo",
+      "patterns": ["Dime sobre el Bone Shaker", "Información del Twin Mill", "Qué sabes de '68 Mercury Cougar", "¿Qué es el Rodger Dodger?", "Quiero saber del '67 Camaro", "¿Qué coche es el Hot Wheels más famoso?", "Busco el R34 Skyline", "Detalles del Batmobile", "¿Qué modelos de F-150 hay?", "Dime la historia del Beetle", "¿Qué hay del Supra?", "Háblame de un Chevy", "Info del Datsun 510", "Búscame un modelo", "Cuéntame de Hot Wheels", "¿Tienes modelos?", "Quiero un modelo", "Dame un modelo", "Información de modelos", "Busca modelos"],
+      "responses": [],
+      "context_set": ""
+    },
+    {
+      "tag": "buscar_rareza",
+      "patterns": ["¿Cómo identifico un Treasure Hunt?", "¿Qué es un Super T-Hunt?", "¿Cuáles son los más raros?", "¿Qué modelos son valiosos?", "Háblame de rarezas", "Cómo reconozco un STH?", "¿Cuál es el Hot Wheels más caro?", "¿Qué significa la flama?", "Consejos para cazar T-Hunts", "Diferencia entre TH y STH", "¿Qué hace valioso un modelo?", "Explícame la Spectraflame", "¿Qué son raros?", "Háblame de rareza", "¿Qué es raro?", "Rarezas Hot Wheels", "Quiero saber de rarezas"],
+      "responses": [],
+      "context_set": ""
+    },
+    {
+      "tag": "pregunta_linea",
+      "patterns": ["¿Qué es la línea Mainline?", "Dime sobre la serie Premium", "¿Qué son los Red Line Club?", "Diferencia entre Car Culture y Mainline", "Háblame de RLC", "¿Qué es la colección básica?", "Qué son las series temáticas", "Qué es la línea Car Culture", "Qué significa JDM en Hot Wheels", "¿Cuáles son las líneas?", "Háblame de líneas", "Qué líneas hay", "Cuéntame las series"],
+      "responses": [],
+      "context_set": ""
+    },
+    {
+      "tag": "pregunta_diseñador",
+      "patterns": ["¿Quién diseñó el Twin Mill?", "Háblame de Jun Imai", "¿Quién es el diseñador del Bone Shaker?", "Menciona diseñadores famosos de Hot Wheels", "Qué hace Ryu Asada", "Quién es Larry Wood", "¿Quién hizo el Camaro original?", "¿Quiénes son los diseñadores?", "Háblame de diseñadores", "¿Qué diseñador?"],
+      "responses": [],
+      "context_set": ""
+    },
+    {
+      "tag": "historia_hw",
+      "patterns": ["¿Quién fundó Hot Wheels?", "Cuándo se fundó Hot Wheels", "Cuál es la historia de la marca", "¿Qué son los 'Sweet Sixteen'?", "Por qué Hot Wheels empezó a hacer coches", "¿Cuál fue el primer modelo Hot Wheels?", "Cuéntame la historia", "Historia de Hot Wheels", "Origen de Hot Wheels", "¿De dónde vienen los Hot Wheels?"],
+      "responses": [],
+      "context_set": ""
+    },
+    {
+      "tag": "despedida",
+      "patterns": ["Adiós", "Gracias por la ayuda", "Hasta luego", "Me voy", "Chao", "Nos vemos", "Fin de la conversación", "Bye", "Hasta", "Nada más", "Terminemos", "Fue un placer"],
+      "responses": ["¡De nada! Feliz cacería y encuentra esos Super Treasure Hunts.", "¡Adiós! Vuelve pronto con más preguntas.", "Suerte en tu colección."],
+      "context_set": ""
+    },
+    {
+      "tag": "agradecimiento",
+      "patterns": ["Gracias", "Muy amable", "Te lo agradezco", "Genial, muchas gracias", "Me sirvió mucho", "Muchas gracias", "Gracias de corazón", "Bien, gracias", "Valoro tu ayuda", "Excelente, gracias"],
+      "responses": ["Un placer ayudarte.", "¿Hay algo más en lo que pueda colaborar?", "Para eso estoy, coleccionista."],
+      "context_set": ""
+    }
+  ]
+}

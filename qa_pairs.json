@@ -1,0 +1,384 @@
+{
+  "qa": [
+    {
+      "question": "¿Qué es un Super Treasure Hunt?",
+      "answer": "⭐ Guía de Rarezas Hot Wheels\n\nLos Super Treasure Hunts (STH) son las más buscadas y valiosas: se distinguen por la pintura Spectraflame, llantas de goma (Real Riders) y suelen llevar un logo especial en la tarjeta."
+    },
+    {
+      "question": "¿Qué es un Treasure Hunt?",
+      "answer": "TH (Treasure Hunt): Un poco más difíciles de encontrar que los básicos, con un pequeño círculo o icono en la tarjeta y mayor valor coleccionista."
+    },
+    {
+      "question": "¿Qué es la línea Mainline?",
+      "answer": "Mainline (Básica): La colección principal, con muchos modelos lanzados anualmente; los Treasure Hunts suelen aparecer en esta línea."
+    },
+    {
+      "question": "¿Quién fundó Hot Wheels?",
+      "answer": "Hot Wheels fue lanzado por Mattel en 1968. Elliot Handler fue uno de los impulsores detrás de la marca."
+    },
+    {
+      "question": "hola",
+      "answer": "¡Hola! Soy tu asistente de Hot Wheels. ¿Qué modelo, serie o rareza te interesa hoy?"
+    },
+    {
+      "question": "gracias",
+      "answer": "De nada, coleccionista. ¡Para eso estoy!"
+    },
+    {
+      "question": "adiós",
+      "answer": "Adiós, disfruta tu colección."
+    },
+    {
+      "question": "¿Quién es Larry Wood?",
+      "answer": "Larry Wood es un diseñador legendario de Hot Wheels. Está asociado a modelos como Bone Shaker y muchos diseños fantasy clásicos."
+    },
+    {
+      "question": "Dime del Bone Shaker",
+      "answer": "Bone Shaker: Diseño de Larry Wood, famoso por su calavera frontal. Es uno de los modelos fantasy más reconocidos y con múltiples variantes (incluyendo versiones RLC y premium)."
+    },
+    {
+      "question": "¿Qué es RLC?",
+      "answer": "RLC (Red Line Club): Club de coleccionistas de Hot Wheels que lanza modelos exclusivos y de alta calidad para miembros."
+    },
+    {
+      "question": "¿Qué sabes del Bone Shaker?",
+      "answer": "Bone Shaker (2006) — Serie: Originals. Rareza: Clásico / Común. Diseñado por Larry Wood se convirtió rápidamente en un ícono de la marca. Es uno de los modelos Fantasy más reconocidos a nivel mundial. Aparece frecuentemente en videojuegos y merchandising. Coleccionabilidad: Alta. Es fácil de encontrar en la línea básica pero las variaciones especiales Premium RLC son muy valoradas. Diseñado por: Larry Wood. Es un diseño original de Hot Wheels muy popular. Conocido por su calavera en la parrilla y ruedas grandes."
+    },
+    {
+      "question": "Bone Shaker",
+      "answer": "Bone Shaker (2006) — Serie: Originals. Rareza: Clásico / Común. Diseñado por Larry Wood se convirtió rápidamente en un ícono de la marca. Es uno de los modelos Fantasy más reconocidos a nivel mundial. Aparece frecuentemente en videojuegos y merchandising. Coleccionabilidad: Alta. Es fácil de encontrar en la línea básica pero las variaciones especiales Premium RLC son muy valoradas. Diseñado por: Larry Wood. Es un diseño original de Hot Wheels muy popular. Conocido por su calavera en la parrilla y ruedas grandes."
+    },
+    {
+      "question": "¿Quién diseñó el Bone Shaker?",
+      "answer": "El Bone Shaker fue diseñado por Larry Wood."
+    },
+    {
+      "question": "Dime del 68 Mercury Cougar",
+      "answer": "68 Mercury Cougar (2024) — Serie: Super T-Hunt. Rareza: STH. Basado en el coche real este modelo es popular por su estilo musculoso. Su versión Super Treasure Hunt de 2024 es una de las cacerías más difíciles del año. Coleccionabilidad: Extremadamente alta para la versión STH. La versión Mainline es común pero el molde es un favorito de los fans. Diseñado por: Ryu Asada. Carro muy raro de encontrar en la línea básica Mainline. Se distingue por su pintura Spectraflame y llantas Real Riders."
+    },
+    {
+      "question": "¿Qué sabes del 68 Mercury Cougar?",
+      "answer": "68 Mercury Cougar (2024) — Serie: Super T-Hunt. Rareza: STH. Basado en el coche real este modelo es popular por su estilo musculoso. Su versión Super Treasure Hunt de 2024 es una de las cacerías más difíciles del año. Coleccionabilidad: Extremadamente alta para la versión STH. La versión Mainline es común pero el molde es un favorito de los fans. Diseñado por: Ryu Asada. Carro muy raro de encontrar en la línea básica Mainline. Se distingue por su pintura Spectraflame y llantas Real Riders."
+    },
+    {
+      "question": "68 Mercury Cougar",
+      "answer": "68 Mercury Cougar (2024) — Serie: Super T-Hunt. Rareza: STH. Basado en el coche real este modelo es popular por su estilo musculoso. Su versión Super Treasure Hunt de 2024 es una de las cacerías más difíciles del año. Coleccionabilidad: Extremadamente alta para la versión STH. La versión Mainline es común pero el molde es un favorito de los fans. Diseñado por: Ryu Asada. Carro muy raro de encontrar en la línea básica Mainline. Se distingue por su pintura Spectraflame y llantas Real Riders."
+    },
+    {
+      "question": "¿Quién diseñó el 68 Mercury Cougar?",
+      "answer": "El 68 Mercury Cougar fue diseñado por Ryu Asada."
+    },
+    {
+      "question": "Dime del Twin Mill",
+      "answer": "Twin Mill (1969) — Serie: Original 16. Rareza: Clásico / Histórico. Parte de los Sweet Sixteen los primeros 16 modelos lanzados. Simboliza la audacia y el diseño futurista de la marca desde sus inicios. Coleccionabilidad: Histórica y Moderada. La versión original de 1969 es muy cara mientras que las reediciones son fáciles de coleccionar. Diseñado por: Ira Gilford. Uno de los primeros diseños originales Original 16 de Elliot Handler. Famoso por sus dos motores V8 expuestos."
+    },
+    {
+      "question": "¿Qué sabes del Twin Mill?",
+      "answer": "Twin Mill (1969) — Serie: Original 16. Rareza: Clásico / Histórico. Parte de los Sweet Sixteen los primeros 16 modelos lanzados. Simboliza la audacia y el diseño futurista de la marca desde sus inicios. Coleccionabilidad: Histórica y Moderada. La versión original de 1969 es muy cara mientras que las reediciones son fáciles de coleccionar. Diseñado por: Ira Gilford. Uno de los primeros diseños originales Original 16 de Elliot Handler. Famoso por sus dos motores V8 expuestos."
+    },
+    {
+      "question": "Twin Mill",
+      "answer": "Twin Mill (1969) — Serie: Original 16. Rareza: Clásico / Histórico. Parte de los Sweet Sixteen los primeros 16 modelos lanzados. Simboliza la audacia y el diseño futurista de la marca desde sus inicios. Coleccionabilidad: Histórica y Moderada. La versión original de 1969 es muy cara mientras que las reediciones son fáciles de coleccionar. Diseñado por: Ira Gilford. Uno de los primeros diseños originales Original 16 de Elliot Handler. Famoso por sus dos motores V8 expuestos."
+    },
+    {
+      "question": "¿Quién diseñó el Twin Mill?",
+      "answer": "El Twin Mill fue diseñado por Ira Gilford."
+    },
+    {
+      "question": "Dime del Rodger Dodger",
+      "answer": "Rodger Dodger (1974) — Serie: Mainline. Rareza: Popular. Un diseño agresivo que se convirtió en sinónimo de la época de los Muscle Cars. Es una pieza recurrente en las colecciones anuales. Coleccionabilidad: Media. Muy común en varias series pero las versiones antiguas y las exclusivas de convenciones son caras. Diseñado por: Larry Wood. Un musculoso clásico americano con un gran motor soplado fuera del capó."
+    },
+    {
+      "question": "¿Qué sabes del Rodger Dodger?",
+      "answer": "Rodger Dodger (1974) — Serie: Mainline. Rareza: Popular. Un diseño agresivo que se convirtió en sinónimo de la época de los Muscle Cars. Es una pieza recurrente en las colecciones anuales. Coleccionabilidad: Media. Muy común en varias series pero las versiones antiguas y las exclusivas de convenciones son caras. Diseñado por: Larry Wood. Un musculoso clásico americano con un gran motor soplado fuera del capó."
+    },
+    {
+      "question": "Rodger Dodger",
+      "answer": "Rodger Dodger (1974) — Serie: Mainline. Rareza: Popular. Un diseño agresivo que se convirtió en sinónimo de la época de los Muscle Cars. Es una pieza recurrente en las colecciones anuales. Coleccionabilidad: Media. Muy común en varias series pero las versiones antiguas y las exclusivas de convenciones son caras. Diseñado por: Larry Wood. Un musculoso clásico americano con un gran motor soplado fuera del capó."
+    },
+    {
+      "question": "¿Quién diseñó el Rodger Dodger?",
+      "answer": "El Rodger Dodger fue diseñado por Larry Wood."
+    },
+    {
+      "question": "Dime del 67 Camaro",
+      "answer": "67 Camaro (1968) — Serie: Original 16. Rareza: Valioso. Fue el primer coche que Hot Wheels produjo para competir directamente con Matchbox marcando el inicio de la marca. Coleccionabilidad: Extremadamente alta para los modelos de 1968 Red Line. Las versiones modernas son básicas. Diseñado por: Harry Bradley. Uno de los primeros 16 modelos lanzados. Las versiones Custom de Hong Kong son extremadamente coleccionables."
+    },
+    {
+      "question": "¿Qué sabes del 67 Camaro?",
+      "answer": "67 Camaro (1968) — Serie: Original 16. Rareza: Valioso. Fue el primer coche que Hot Wheels produjo para competir directamente con Matchbox marcando el inicio de la marca. Coleccionabilidad: Extremadamente alta para los modelos de 1968 Red Line. Las versiones modernas son básicas. Diseñado por: Harry Bradley. Uno de los primeros 16 modelos lanzados. Las versiones Custom de Hong Kong son extremadamente coleccionables."
+    },
+    {
+      "question": "67 Camaro",
+      "answer": "67 Camaro (1968) — Serie: Original 16. Rareza: Valioso. Fue el primer coche que Hot Wheels produjo para competir directamente con Matchbox marcando el inicio de la marca. Coleccionabilidad: Extremadamente alta para los modelos de 1968 Red Line. Las versiones modernas son básicas. Diseñado por: Harry Bradley. Uno de los primeros 16 modelos lanzados. Las versiones Custom de Hong Kong son extremadamente coleccionables."
+    },
+    {
+      "question": "¿Quién diseñó el 67 Camaro?",
+      "answer": "El 67 Camaro fue diseñado por Harry Bradley."
+    },
+    {
+      "question": "Dime del Nissan Skyline GT-R R34",
+      "answer": "Nissan Skyline GT-R R34 (1999) — Serie: Fast & Furious. Rareza: Premium. Representa el auge de los modelos JDM Japanese Domestic Market en la cultura pop. Es un pilar de las colecciones Premium de Hot Wheels. Coleccionabilidad: Muy alta. Casi todas las versiones de Skyline se agotan rápidamente especialmente en la línea Premium. Diseñado por: Ryu Asada. Modelo icónico de la línea Premium Car Culture. Muy demandado por los fanáticos de JDM y las películas."
+    },
+    {
+      "question": "¿Qué sabes del Nissan Skyline GT-R R34?",
+      "answer": "Nissan Skyline GT-R R34 (1999) — Serie: Fast & Furious. Rareza: Premium. Representa el auge de los modelos JDM Japanese Domestic Market en la cultura pop. Es un pilar de las colecciones Premium de Hot Wheels. Coleccionabilidad: Muy alta. Casi todas las versiones de Skyline se agotan rápidamente especialmente en la línea Premium. Diseñado por: Ryu Asada. Modelo icónico de la línea Premium Car Culture. Muy demandado por los fanáticos de JDM y las películas."
+    },
+    {
+      "question": "Nissan Skyline GT-R R34",
+      "answer": "Nissan Skyline GT-R R34 (1999) — Serie: Fast & Furious. Rareza: Premium. Representa el auge de los modelos JDM Japanese Domestic Market en la cultura pop. Es un pilar de las colecciones Premium de Hot Wheels. Coleccionabilidad: Muy alta. Casi todas las versiones de Skyline se agotan rápidamente especialmente en la línea Premium. Diseñado por: Ryu Asada. Modelo icónico de la línea Premium Car Culture. Muy demandado por los fanáticos de JDM y las películas."
+    },
+    {
+      "question": "¿Quién diseñó el Nissan Skyline GT-R R34?",
+      "answer": "El Nissan Skyline GT-R R34 fue diseñado por Ryu Asada."
+    },
+    {
+      "question": "Dime del Porsche 934.5",
+      "answer": "Porsche 934.5 (2023) — Serie: Car Culture. Rareza: Premium. Basado en el coche de carreras real este modelo ejemplifica el nivel de detalle que Hot Wheels ofrece en sus líneas Premium de alta calidad. Coleccionabilidad: Alta. Común dentro de la línea Car Culture pero deseable por su calidad de molde. Diseñado por: Jun Imai. Modelo detallado con diseño de carreras de la serie premium. Excelente calidad de pintura y llantas de goma."
+    },
+    {
+      "question": "¿Qué sabes del Porsche 934.5?",
+      "answer": "Porsche 934.5 (2023) — Serie: Car Culture. Rareza: Premium. Basado en el coche de carreras real este modelo ejemplifica el nivel de detalle que Hot Wheels ofrece en sus líneas Premium de alta calidad. Coleccionabilidad: Alta. Común dentro de la línea Car Culture pero deseable por su calidad de molde. Diseñado por: Jun Imai. Modelo detallado con diseño de carreras de la serie premium. Excelente calidad de pintura y llantas de goma."
+    },
+    {
+      "question": "Porsche 934.5",
+      "answer": "Porsche 934.5 (2023) — Serie: Car Culture. Rareza: Premium. Basado en el coche de carreras real este modelo ejemplifica el nivel de detalle que Hot Wheels ofrece en sus líneas Premium de alta calidad. Coleccionabilidad: Alta. Común dentro de la línea Car Culture pero deseable por su calidad de molde. Diseñado por: Jun Imai. Modelo detallado con diseño de carreras de la serie premium. Excelente calidad de pintura y llantas de goma."
+    },
+    {
+      "question": "¿Quién diseñó el Porsche 934.5?",
+      "answer": "El Porsche 934.5 fue diseñado por Jun Imai."
+    },
+    {
+      "question": "Dime del Datsun 510 Wagon",
+      "answer": "Datsun 510 Wagon (2013) — Serie: Mainline. Rareza: Popular JDM. Popularizado en gran medida gracias al trabajo del diseñador Jun Imai. Es uno de los modelos JDM más exitosos y replicados en la línea básica. Coleccionabilidad: Muy alta. Es un modelo cazado activamente incluso en la línea básica. Diseñado por: Jun Imai. Un favorito entre los coleccionistas de vehículos japoneses modificados."
+    },
+    {
+      "question": "¿Qué sabes del Datsun 510 Wagon?",
+      "answer": "Datsun 510 Wagon (2013) — Serie: Mainline. Rareza: Popular JDM. Popularizado en gran medida gracias al trabajo del diseñador Jun Imai. Es uno de los modelos JDM más exitosos y replicados en la línea básica. Coleccionabilidad: Muy alta. Es un modelo cazado activamente incluso en la línea básica. Diseñado por: Jun Imai. Un favorito entre los coleccionistas de vehículos japoneses modificados."
+    },
+    {
+      "question": "Datsun 510 Wagon",
+      "answer": "Datsun 510 Wagon (2013) — Serie: Mainline. Rareza: Popular JDM. Popularizado en gran medida gracias al trabajo del diseñador Jun Imai. Es uno de los modelos JDM más exitosos y replicados en la línea básica. Coleccionabilidad: Muy alta. Es un modelo cazado activamente incluso en la línea básica. Diseñado por: Jun Imai. Un favorito entre los coleccionistas de vehículos japoneses modificados."
+    },
+    {
+      "question": "¿Quién diseñó el Datsun 510 Wagon?",
+      "answer": "El Datsun 510 Wagon fue diseñado por Jun Imai."
+    },
+    {
+      "question": "Dime del Ford F-150 SVT Lightning",
+      "answer": "Ford F-150 SVT Lightning (2022) — Serie: Mainline. Rareza: Común. Una de las camionetas más vendidas en la vida real representada fielmente en escala 1:64. Coleccionabilidad: Media. Fácil de encontrar. Diseñado por: Phil Riehlman. Camioneta deportiva moderna incluida en la colección básica."
+    },
+    {
+      "question": "¿Qué sabes del Ford F-150 SVT Lightning?",
+      "answer": "Ford F-150 SVT Lightning (2022) — Serie: Mainline. Rareza: Común. Una de las camionetas más vendidas en la vida real representada fielmente en escala 1:64. Coleccionabilidad: Media. Fácil de encontrar. Diseñado por: Phil Riehlman. Camioneta deportiva moderna incluida en la colección básica."
+    },
+    {
+      "question": "Ford F-150 SVT Lightning",
+      "answer": "Ford F-150 SVT Lightning (2022) — Serie: Mainline. Rareza: Común. Una de las camionetas más vendidas en la vida real representada fielmente en escala 1:64. Coleccionabilidad: Media. Fácil de encontrar. Diseñado por: Phil Riehlman. Camioneta deportiva moderna incluida en la colección básica."
+    },
+    {
+      "question": "¿Quién diseñó el Ford F-150 SVT Lightning?",
+      "answer": "El Ford F-150 SVT Lightning fue diseñado por Phil Riehlman."
+    },
+    {
+      "question": "Dime del Batmobile The Batman",
+      "answer": "Batmobile The Batman (2022) — Serie: Screen Time. Rareza: Popular. Parte de la línea de modelos inspirados en vehículos de cine y televisión una de las series temáticas más vendidas. Coleccionabilidad: Media. Popularidad alta debido a la película pero alta disponibilidad. Diseñado por: Bryan Benedict. La versión del vehículo de la película The Batman. Pertenece a la serie temática Screen Time."
+    },
+    {
+      "question": "¿Qué sabes del Batmobile The Batman?",
+      "answer": "Batmobile The Batman (2022) — Serie: Screen Time. Rareza: Popular. Parte de la línea de modelos inspirados en vehículos de cine y televisión una de las series temáticas más vendidas. Coleccionabilidad: Media. Popularidad alta debido a la película pero alta disponibilidad. Diseñado por: Bryan Benedict. La versión del vehículo de la película The Batman. Pertenece a la serie temática Screen Time."
+    },
+    {
+      "question": "Batmobile The Batman",
+      "answer": "Batmobile The Batman (2022) — Serie: Screen Time. Rareza: Popular. Parte de la línea de modelos inspirados en vehículos de cine y televisión una de las series temáticas más vendidas. Coleccionabilidad: Media. Popularidad alta debido a la película pero alta disponibilidad. Diseñado por: Bryan Benedict. La versión del vehículo de la película The Batman. Pertenece a la serie temática Screen Time."
+    },
+    {
+      "question": "¿Quién diseñó el Batmobile The Batman?",
+      "answer": "El Batmobile The Batman fue diseñado por Bryan Benedict."
+    },
+    {
+      "question": "Dime del Volkswagen Beetle",
+      "answer": "Volkswagen Beetle (1968) — Serie: Original 16. Rareza: Clásico / Histórico. Junto con el Camaro y el Mustang fue vital en los inicios de la marca. Las versiones Red Line rueda con línea roja son caras. Coleccionabilidad: Histórica. Diseñado por: Harry Bradley. Uno de los originales del Sweet Sixteen. Su diseño simple lo hizo muy popular."
+    },
+    {
+      "question": "¿Qué sabes del Volkswagen Beetle?",
+      "answer": "Volkswagen Beetle (1968) — Serie: Original 16. Rareza: Clásico / Histórico. Junto con el Camaro y el Mustang fue vital en los inicios de la marca. Las versiones Red Line rueda con línea roja son caras. Coleccionabilidad: Histórica. Diseñado por: Harry Bradley. Uno de los originales del Sweet Sixteen. Su diseño simple lo hizo muy popular."
+    },
+    {
+      "question": "Volkswagen Beetle",
+      "answer": "Volkswagen Beetle (1968) — Serie: Original 16. Rareza: Clásico / Histórico. Junto con el Camaro y el Mustang fue vital en los inicios de la marca. Las versiones Red Line rueda con línea roja son caras. Coleccionabilidad: Histórica. Diseñado por: Harry Bradley. Uno de los originales del Sweet Sixteen. Su diseño simple lo hizo muy popular."
+    },
+    {
+      "question": "¿Quién diseñó el Volkswagen Beetle?",
+      "answer": "El Volkswagen Beetle fue diseñado por Harry Bradley."
+    },
+    {
+      "question": "Dime del Toyota Supra",
+      "answer": "Toyota Supra (2019) — Serie: Mainline. Rareza: JDM. Un modelo clave que simboliza la era moderna del coleccionismo JDM. Coleccionabilidad: Muy alta. Diseñado por: Ryu Asada. Modelo muy solicitado por los coleccionistas de coches deportivos y JDM."
+    },
+    {
+      "question": "¿Qué sabes del Toyota Supra?",
+      "answer": "Toyota Supra (2019) — Serie: Mainline. Rareza: JDM. Un modelo clave que simboliza la era moderna del coleccionismo JDM. Coleccionabilidad: Muy alta. Diseñado por: Ryu Asada. Modelo muy solicitado por los coleccionistas de coches deportivos y JDM."
+    },
+    {
+      "question": "Toyota Supra",
+      "answer": "Toyota Supra (2019) — Serie: Mainline. Rareza: JDM. Un modelo clave que simboliza la era moderna del coleccionismo JDM. Coleccionabilidad: Muy alta. Diseñado por: Ryu Asada. Modelo muy solicitado por los coleccionistas de coches deportivos y JDM."
+    },
+    {
+      "question": "¿Quién diseñó el Toyota Supra?",
+      "answer": "El Toyota Supra fue diseñado por Ryu Asada."
+    },
+    {
+      "question": "Dime del Chevy Silverado",
+      "answer": "Chevy Silverado (2020) — Serie: Mainline. Rareza: Común. Otro de los modelos americanos icónicos que Hot Wheels ha fabricado en muchas variaciones. Coleccionabilidad: Baja a Media. Diseñado por: Phil Riehlman. Camioneta popular en varias series temáticas."
+    },
+    {
+      "question": "¿Qué sabes del Chevy Silverado?",
+      "answer": "Chevy Silverado (2020) — Serie: Mainline. Rareza: Común. Otro de los modelos americanos icónicos que Hot Wheels ha fabricado en muchas variaciones. Coleccionabilidad: Baja a Media. Diseñado por: Phil Riehlman. Camioneta popular en varias series temáticas."
+    },
+    {
+      "question": "Chevy Silverado",
+      "answer": "Chevy Silverado (2020) — Serie: Mainline. Rareza: Común. Otro de los modelos americanos icónicos que Hot Wheels ha fabricado en muchas variaciones. Coleccionabilidad: Baja a Media. Diseñado por: Phil Riehlman. Camioneta popular en varias series temáticas."
+    },
+    {
+      "question": "¿Quién diseñó el Chevy Silverado?",
+      "answer": "El Chevy Silverado fue diseñado por Phil Riehlman."
+    },
+    {
+      "question": "Dime del La Famosa Custom",
+      "answer": "La Famosa Custom (1970) — Serie: RLC. Rareza: Exclusivo/Limitado. Representa la cúspide del coleccionismo de Hot Wheels con detalles y acabados inigualables. Coleccionabilidad: Extremadamente alta. Solo disponible para miembros RLC y con tiradas limitadas. Diseñado por: Larry Wood. Diseño custom con chasis de metal y llantas de goma limitado a miembros RLC."
+    },
+    {
+      "question": "¿Qué sabes del La Famosa Custom?",
+      "answer": "La Famosa Custom (1970) — Serie: RLC. Rareza: Exclusivo/Limitado. Representa la cúspide del coleccionismo de Hot Wheels con detalles y acabados inigualables. Coleccionabilidad: Extremadamente alta. Solo disponible para miembros RLC y con tiradas limitadas. Diseñado por: Larry Wood. Diseño custom con chasis de metal y llantas de goma limitado a miembros RLC."
+    },
+    {
+      "question": "La Famosa Custom",
+      "answer": "La Famosa Custom (1970) — Serie: RLC. Rareza: Exclusivo/Limitado. Representa la cúspide del coleccionismo de Hot Wheels con detalles y acabados inigualables. Coleccionabilidad: Extremadamente alta. Solo disponible para miembros RLC y con tiradas limitadas. Diseñado por: Larry Wood. Diseño custom con chasis de metal y llantas de goma limitado a miembros RLC."
+    },
+    {
+      "question": "¿Quién diseñó el La Famosa Custom?",
+      "answer": "El La Famosa Custom fue diseñado por Larry Wood."
+    },
+    {
+      "question": "Quién es Larry Wood?",
+      "answer": "Larry Wood es un diseñador de Hot Wheels. Modelos asociados en mi base: Bone Shaker, Rodger Dodger, La Famosa Custom."
+    },
+    {
+      "question": "Quién es Ryu Asada?",
+      "answer": "Ryu Asada es un diseñador de Hot Wheels. Modelos asociados en mi base: 68 Mercury Cougar, Nissan Skyline GT-R R34, Toyota Supra."
+    },
+    {
+      "question": "¿Quién es Ryu Asada?",
+      "answer": "Ryu Asada es un diseñador de Hot Wheels. Modelos asociados en mi base: 68 Mercury Cougar, Nissan Skyline GT-R R34, Toyota Supra."
+    },
+    {
+      "question": "Quién es Ira Gilford?",
+      "answer": "Ira Gilford es un diseñador de Hot Wheels. Modelos asociados en mi base: Twin Mill."
+    },
+    {
+      "question": "¿Quién es Ira Gilford?",
+      "answer": "Ira Gilford es un diseñador de Hot Wheels. Modelos asociados en mi base: Twin Mill."
+    },
+    {
+      "question": "Quién es Harry Bradley?",
+      "answer": "Harry Bradley es un diseñador de Hot Wheels. Modelos asociados en mi base: 67 Camaro, Volkswagen Beetle."
+    },
+    {
+      "question": "¿Quién es Harry Bradley?",
+      "answer": "Harry Bradley es un diseñador de Hot Wheels. Modelos asociados en mi base: 67 Camaro, Volkswagen Beetle."
+    },
+    {
+      "question": "Quién es Jun Imai?",
+      "answer": "Jun Imai es un diseñador de Hot Wheels. Modelos asociados en mi base: Porsche 934.5, Datsun 510 Wagon."
+    },
+    {
+      "question": "¿Quién es Jun Imai?",
+      "answer": "Jun Imai es un diseñador de Hot Wheels. Modelos asociados en mi base: Porsche 934.5, Datsun 510 Wagon."
+    },
+    {
+      "question": "Quién es Phil Riehlman?",
+      "answer": "Phil Riehlman es un diseñador de Hot Wheels. Modelos asociados en mi base: Ford F-150 SVT Lightning, Chevy Silverado."
+    },
+    {
+      "question": "¿Quién es Phil Riehlman?",
+      "answer": "Phil Riehlman es un diseñador de Hot Wheels. Modelos asociados en mi base: Ford F-150 SVT Lightning, Chevy Silverado."
+    },
+    {
+      "question": "Quién es Bryan Benedict?",
+      "answer": "Bryan Benedict es un diseñador de Hot Wheels. Modelos asociados en mi base: Batmobile The Batman."
+    },
+    {
+      "question": "¿Quién es Bryan Benedict?",
+      "answer": "Bryan Benedict es un diseñador de Hot Wheels. Modelos asociados en mi base: Batmobile The Batman."
+    },
+    {
+      "question": "¿Qué significa Popular JDM?",
+      "answer": "Popular JDM: Popular JDM (información general)."
+    },
+    {
+      "question": "¿Qué significa Común?",
+      "answer": "Común: Común (información general)."
+    },
+    {
+      "question": "¿Qué significa JDM?",
+      "answer": "JDM: JDM (información general)."
+    },
+    {
+      "question": "¿Qué significa Valioso?",
+      "answer": "Valioso: Valioso (información general)."
+    },
+    {
+      "question": "¿Qué significa Exclusivo/Limitado?",
+      "answer": "Exclusivo/Limitado: Exclusivo/Limitado (información general)."
+    },
+    {
+      "question": "¿Qué significa Premium?",
+      "answer": "Premium: Premium (información general)."
+    },
+    {
+      "question": "¿Qué significa Popular?",
+      "answer": "Popular: Popular (información general)."
+    },
+    {
+      "question": "¿Qué significa Clásico / Histórico?",
+      "answer": "Clásico / Histórico: Clásico / Histórico (información general)."
+    },
+    {
+      "question": "¿Qué significa STH?",
+      "answer": "STH: STH (información general)."
+    },
+    {
+      "question": "¿Qué significa Clásico / Común?",
+      "answer": "Clásico / Común: Clásico / Común (información general)."
+    },
+    {
+      "question": "¿Qué es la línea Screen Time?",
+      "answer": "Screen Time: Línea de Hot Wheels. Screen Time suele incluir modelos con características específicas."
+    },
+    {
+      "question": "¿Qué es la línea Car Culture?",
+      "answer": "Car Culture: Línea de Hot Wheels. Car Culture suele incluir modelos con características específicas."
+    },
+    {
+      "question": "¿Qué es la línea Super T-Hunt?",
+      "answer": "Super T-Hunt: Línea de Hot Wheels. Super T-Hunt suele incluir modelos con características específicas."
+    },
+    {
+      "question": "¿Qué es la línea Originals?",
+      "answer": "Originals: Línea de Hot Wheels. Originals suele incluir modelos con características específicas."
+    },
+    {
+      "question": "¿Qué es la línea Fast & Furious?",
+      "answer": "Fast & Furious: Línea de Hot Wheels. Fast & Furious suele incluir modelos con características específicas."
+    },
+    {
+      "question": "¿Qué es la línea RLC?",
+      "answer": "RLC: Línea de Hot Wheels. RLC suele incluir modelos con características específicas."
+    },
+    {
+      "question": "¿Qué es la línea Original 16?",
+      "answer": "Original 16: Línea de Hot Wheels. Original 16 suele incluir modelos con características específicas."
+    }
+  ]
+}
